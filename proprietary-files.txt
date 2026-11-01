@@ -77,10 +77,8 @@ vendor/lib/libqtigef.so
 vendor/firmware/tas256x_reg.bin|de262d6c3c388ae0c94b6a767bbcd38f07e3a401
 
 # Audio hardware - from vayu
-vendor/lib/hw/audio.primary.msmnile.so:vendor/lib/hw/audio.primary.vayu.so;FIX_SONAME|736764a2dd727701e81a145ab77e00d60dbaaeb8|1ba1c82aca53f6e3f45fe184d085b5ede8f2a0b0
 vendor/lib/hw/vendor.qti.hardware.audiohalext@1.0-impl.so|78c3d718fa0d7b15bb7a61adeb737e39e2b793e0
 vendor/lib/vndk/libxlog.so|bdb3d8d8b37bd4e1e84f59d912457690e7388f2e
-vendor/lib/liba2dpoffload.so:vendor/lib/liba2dpoffload_vayu.so;FIX_SONAME|d806efe4fccc1022f34c3171b63a8333118289c6|eaf61aafdabc78cf2bf47840e740423de8ddf910
 vendor/lib/libadm.so|c5d8693dbec640d3366ad7620833b2e4387f3c01
 vendor/lib/libaudio_log_utils.so|71ec4d31ad6c9e9a4bee8db7b5ab55b70ef7c4c3
 vendor/lib/libaudioconfigstore.so|a00b695d8ec2666bdce729e0f947149c3b78b2b5

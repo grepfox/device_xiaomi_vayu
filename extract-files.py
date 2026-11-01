@@ -56,12 +56,6 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(' +seclabel u:r:batterysecret:s0\n', ''),
     'vendor/lib/libaudioroute_ext.so': blob_fixup()
         .replace_needed('libaudioroute.so', 'libaudioroute-v34.so'),
-    'vendor/lib/hw/audio.primary.vayu.so': blob_fixup()
-        .binary_regex_replace(
-            b'/vendor/lib/liba2dpoffload.so',
-            b'liba2dpoffload_vayu.so\x00\x00\x00\x00\x00\x00\x00',
-        )
-        .replace_needed('libaudioroute.so', 'libaudioroute-v34.so'),
     ('vendor/lib64/libalLDC.so', 'vendor/lib64/libalAILDC.so', 'vendor/lib64/libalhLDC.so'): blob_fixup()
         .clear_symbol_version('AHardwareBuffer_allocate')
         .clear_symbol_version('AHardwareBuffer_describe')
