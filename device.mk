@@ -151,6 +151,16 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.memtrack-service
 
+SOONG_CONFIG_NAMESPACES += surfaceflinger
+SOONG_CONFIG_surfaceflinger := \
+    frame_rate_category_min \
+    frame_rate_category_normal \
+    frame_rate_category_high
+
+SOONG_CONFIG_surfaceflinger_frame_rate_category_min := 120
+SOONG_CONFIG_surfaceflinger_frame_rate_category_normal := 60
+SOONG_CONFIG_surfaceflinger_frame_rate_category_high := 90
+
 # DRM
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
