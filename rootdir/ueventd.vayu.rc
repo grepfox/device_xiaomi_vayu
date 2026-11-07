@@ -1,0 +1,5 @@
+modalias_handling enabled
+firmware_directories /vendor/firmware/ /vendor/firmware_mnt/image/
+
+/dev/qcom_rmtfs_mem1      0660   root       system
+/dev/fastrpc-*            0664   system     system

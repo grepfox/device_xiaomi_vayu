@@ -1,0 +1,11 @@
+type tqftpserv, domain;
+type tqftpserv_exec, exec_type, vendor_file_type, file_type;
+type tqftpserv_data_file, file_type, data_file_type;
+
+init_daemon_domain(tqftpserv)
+
+allow tqftpserv self:qipcrtr_socket create_socket_perms_no_ioctl;
+r_dir_file(tqftpserv, firmware_file)
+r_dir_file(tqftpserv, vendor_file)
+allow tqftpserv tqftpserv_data_file:dir create_dir_perms;
+allow tqftpserv tqftpserv_data_file:file create_file_perms;

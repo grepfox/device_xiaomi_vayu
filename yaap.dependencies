@@ -1,7 +1,7 @@
 [
   {
-    "repository": "kernel_xiaomi_vayu",
-    "target_path": "kernel/xiaomi/vayu"
+    "repository": "kernel_xiaomi_vayu-mainline",
+    "target_path": "kernel/xiaomi/vayu-612"
   },
   {
     "repository": "vendor_xiaomi_vayu",
