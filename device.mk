@@ -75,7 +75,7 @@ PRODUCT_PACKAGES += \
 # Keymint / Gatekeeper
 PRODUCT_PACKAGES += \
     android.hardware.security.keymint-service.nonsecure \
-    android.hardware.gatekeeper-service.nonsecure
+    com.android.hardware.gatekeeper.nonsecure
 
 # DRM
 PRODUCT_PACKAGES += \
