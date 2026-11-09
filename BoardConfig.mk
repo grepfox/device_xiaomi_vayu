@@ -34,6 +34,7 @@ BOARD_KERNEL_PAGESIZE := 4096
 BOARD_KERNEL_CMDLINE := console=ttyMSM0,115200n8 androidboot.console=ttyMSM0
 BOARD_KERNEL_CMDLINE += androidboot.hardware=vayu androidboot.fstab_suffix=vayu
 BOARD_KERNEL_CMDLINE += androidboot.boot_devices=soc@0/1d84000.ufshc
+BOARD_KERNEL_CMDLINE += firmware_class.path=/vendor/firmware sysctl.kernel.firmware_config.force_sysfs_fallback=1
 BOARD_KERNEL_CMDLINE += clk_ignore_unused pd_ignore_unused printk.devkmsg=on
 BOARD_KERNEL_CMDLINE += console=tty0 loglevel=4 panic=0 androidboot.init_fatal_panic=true reboot=warm fbcon=font:TER16x32
 BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
