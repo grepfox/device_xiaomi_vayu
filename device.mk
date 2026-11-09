@@ -53,7 +53,8 @@ PRODUCT_VENDOR_PROPERTIES += \
     ro.hardware.vulkan=pastel \
     ro.opengles.version=196609 \
     ro.sf.lcd_density=410 \
-    ro.surface_flinger.default_composition_pixel_format=5
+    ro.surface_flinger.default_composition_pixel_format=5 \
+    vendor.minigbm.debug=nocompression
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.vulkan.level-0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.vulkan.level.xml \
