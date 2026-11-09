@@ -35,8 +35,7 @@ BOARD_KERNEL_CMDLINE := console=ttyMSM0,115200n8
 BOARD_KERNEL_CMDLINE += androidboot.hardware=vayu androidboot.fstab_suffix=vayu
 BOARD_KERNEL_CMDLINE += androidboot.boot_devices=soc@0/1d84000.ufshc
 BOARD_KERNEL_CMDLINE += firmware_class.path=/vendor/firmware sysctl.kernel.firmware_config.force_sysfs_fallback=1
-BOARD_KERNEL_CMDLINE += clk_ignore_unused pd_ignore_unused printk.devkmsg=on log_buf_len=4M
-BOARD_KERNEL_CMDLINE += console=tty0 loglevel=4 panic=0 androidboot.init_fatal_panic=true
+BOARD_KERNEL_CMDLINE += clk_ignore_unused pd_ignore_unused log_buf_len=4M
 BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
 BOARD_KERNEL_CMDLINE += androidboot.audio.tinyalsa.ignore_output=true androidboot.audio.tinyalsa.simulate_input=true
 BOARD_KERNEL_IMAGE_NAME := Image

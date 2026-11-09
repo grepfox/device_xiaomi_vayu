@@ -1,8 +1,6 @@
 import /vendor/etc/init/hw/init.vayu.usb.rc
 
 on early-init
-    mkdir /metadata/bootlog 0770 root root
-    start vendor.bootlog
     exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules qrtr qrtr-smd
 
 on fs
@@ -32,8 +30,3 @@ service vendor.tqftpserv /vendor/bin/tqftpserv
     user root
     group system
 
-service vendor.bootlog /system/bin/sh -c "while true; do dmesg > /metadata/bootlog/dmesg.txt; logcat -b all -d > /metadata/bootlog/logcat.txt 2>&1; sync; sleep 1; done"
-    user root
-    group root log
-    seclabel u:r:su:s0
-    disabled
