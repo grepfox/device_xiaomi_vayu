@@ -37,6 +37,7 @@ BOARD_KERNEL_CMDLINE += androidboot.boot_devices=soc@0/1d84000.ufshc
 BOARD_KERNEL_CMDLINE += clk_ignore_unused pd_ignore_unused printk.devkmsg=on
 BOARD_KERNEL_CMDLINE += console=tty0 loglevel=4 panic=0 androidboot.init_fatal_panic=true reboot=warm fbcon=font:TER16x32
 BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
+BOARD_KERNEL_CMDLINE += androidboot.audio.tinyalsa.ignore_output=true androidboot.audio.tinyalsa.simulate_input=true
 BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 BOARD_KERNEL_SEPARATED_DTBO := true
