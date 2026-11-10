@@ -16,7 +16,7 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
 
-PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
+PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH) $(LOCAL_PATH)/turnip
 
 # Audio
 $(call inherit-product, hardware/interfaces/audio/aidl/default/audio_effects.mk)
@@ -36,7 +36,7 @@ PRODUCT_PACKAGES += \
     tinymix \
     tinyplay
 
-# Graphics: drm_hwcomposer + minigbm (msm backend) + ANGLE/SwiftShader
+# Graphics
 $(call soong_config_set,minigbm,platform,msm)
 
 PRODUCT_PACKAGES += \
@@ -46,11 +46,12 @@ PRODUCT_PACKAGES += \
     libEGL_angle \
     libGLESv1_CM_angle \
     libGLESv2_angle \
-    vulkan.pastel
+    vulkan.pastel \
+    vulkan.adreno
 
 PRODUCT_VENDOR_PROPERTIES += \
     ro.hardware.egl=angle \
-    ro.hardware.vulkan=pastel \
+    ro.hardware.vulkan=adreno \
     ro.opengles.version=196609 \
     ro.sf.lcd_density=410 \
     ro.surface_flinger.default_composition_pixel_format=5 \

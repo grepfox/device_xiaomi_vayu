@@ -1,0 +1,21 @@
+soong_namespace {
+}
+
+cc_prebuilt_library_shared {
+    name: "vulkan.adreno",
+    vendor: true,
+    relative_install_path: "hw",
+    compile_multilib: "both",
+    multilib: {
+        lib64: {
+            srcs: ["arm64/vulkan.adreno.so"],
+        },
+        lib32: {
+            srcs: ["arm/vulkan.adreno.so"],
+        },
+    },
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
