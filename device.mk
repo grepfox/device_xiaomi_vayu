@@ -66,6 +66,11 @@ PRODUCT_COPY_FILES += \
     $(foreach f,a630_sqe.fw a640_gmu.bin a640_zap.mdt a640_zap.b00 a640_zap.b01 a640_zap.b02, \
         vendor/xiaomi/vayu/proprietary/vendor/firmware/$(f):$(TARGET_COPY_OUT_VENDOR)/firmware/$(f))
 
+# Touchscreen firmware
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/firmware/j20s_novatek_ts_fw01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/j20s_novatek_ts_fw01.bin \
+    $(LOCAL_PATH)/firmware/j20s_novatek_ts_fw02.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/j20s_novatek_ts_fw02.bin
+
 # Health / Power
 PRODUCT_PACKAGES += \
     android.hardware.health-service.example \
