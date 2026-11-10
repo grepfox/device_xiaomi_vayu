@@ -72,6 +72,18 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/firmware/j20s_novatek_ts_fw01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/j20s_novatek_ts_fw01.bin \
     $(LOCAL_PATH)/firmware/j20s_novatek_ts_fw02.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/j20s_novatek_ts_fw02.bin
 
+# Overlays
+PRODUCT_PACKAGES += \
+    ApertureOverlayVayu \
+    CarrierConfigOverlayVayu \
+    FrameworkResOverlayVayu \
+    SettingsOverlayVayu \
+    SettingsProviderOverlayVayu \
+    SystemUIOverlayVayu \
+    TelephonyOverlayVayu \
+    WifiResourcesOverlayVayu \
+    YAAPSettingsOverlayVayu
+
 # Health / Power
 PRODUCT_PACKAGES += \
     android.hardware.health-service.example \
@@ -121,6 +133,7 @@ PRODUCT_PACKAGES += \
     wpa_supplicant.conf
 
 PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.wifi.direct.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.direct.xml \
     frameworks/native/data/etc/android.hardware.wifi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.xml \
     frameworks/native/data/etc/android.hardware.usb.accessory.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.accessory.xml \
     frameworks/native/data/etc/android.hardware.usb.host.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml \
