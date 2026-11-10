@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="config_availableColorModes" />
+    <integer-array name="config_displayCompositionColorModes" />
+    <integer-array name="config_displayCompositionColorSpaces" />
+    <integer name="config_accessibilityColorMode">-1</integer>
+    <bool name="config_enableWcgMode">false</bool>
+
+    <bool name="config_dozeAfterScreenOffByDefault">false</bool>
+    <bool name="config_dozeAlwaysOnDisplayAvailable">false</bool>
+    <bool name="config_dozePulsePickup">false</bool>
+    <bool name="config_supportDoubleTapWake">false</bool>
+</resources>

@@ -87,9 +87,11 @@ PRODUCT_PACKAGES += \
     ApertureOverlayVayu \
     CarrierConfigOverlayVayu \
     FrameworkResOverlayVayu \
+    FrameworkResOverlayVayu612 \
     SettingsOverlayVayu \
     SettingsProviderOverlayVayu \
     SystemUIOverlayVayu \
+    SystemUIOverlayVayu612 \
     TelephonyOverlayVayu \
     WifiResourcesOverlayVayu \
     YAAPSettingsOverlayVayu
