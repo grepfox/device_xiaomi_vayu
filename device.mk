@@ -72,6 +72,11 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/firmware/j20s_novatek_ts_fw01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/j20s_novatek_ts_fw01.bin \
     $(LOCAL_PATH)/firmware/j20s_novatek_ts_fw02.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/j20s_novatek_ts_fw02.bin
 
+# Modem firmware
+PRODUCT_PACKAGES += \
+    vayu_modem_pr \
+    vayu_wlanmdsp
+
 # Wi-Fi firmware
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/firmware/firmware-5.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath10k/WCN3990/hw1.0/firmware-5.bin \

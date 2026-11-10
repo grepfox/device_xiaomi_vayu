@@ -1,2 +1,16 @@
 soong_namespace {
 }
+
+install_symlink {
+    name: "vayu_wlanmdsp",
+    installed_location: "firmware/wlanmdsp.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/wlanmdsp.mbn",
+    soc_specific: true,
+}
+
+install_symlink {
+    name: "vayu_modem_pr",
+    installed_location: "firmware/modem_pr",
+    symlink_target: "/vendor/firmware_mnt/image/modem_pr",
+    soc_specific: true,
+}
