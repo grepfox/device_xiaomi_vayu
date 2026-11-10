@@ -134,8 +134,7 @@ PRODUCT_COPY_FILES += \
 
 # USB
 PRODUCT_PACKAGES += \
-    android.hardware.usb-service.example \
-    android.hardware.usb.gadget-service.example
+    android.hardware.usb-service.example
 
 # Wi-Fi
 PRODUCT_PACKAGES += \
