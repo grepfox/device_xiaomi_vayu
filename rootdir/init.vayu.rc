@@ -14,6 +14,8 @@ on late-fs
 on post-fs-data
     mkdir /data/vendor/tmp 0770 root root
     mkdir /data/vendor/tmp/tqftpserv 0770 root root
+    chown system system /sys/class/backlight/backlight/brightness
+    chown system system /sys/class/backlight/backlight/bl_power
 
 service vendor.rmtfs /vendor/bin/rmtfs -o /dev/block/by-name -P -r -s
     class core
