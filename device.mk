@@ -93,6 +93,7 @@ PRODUCT_PACKAGES += \
     SystemUIOverlayVayu \
     SystemUIOverlayVayu612 \
     TelephonyOverlayVayu \
+    TelephonyOverlayVayu612 \
     WifiResourcesOverlayVayu \
     YAAPSettingsOverlayVayu
 
@@ -149,3 +150,55 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.usb.accessory.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.accessory.xml \
     frameworks/native/data/etc/android.hardware.usb.host.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml \
     frameworks/native/data/etc/android.hardware.touchscreen.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.xml
+
+# RIL
+PRODUCT_SOONG_NAMESPACES += vendor/xiaomi/vayu
+PRODUCT_PACKAGES += \
+    libidl \
+    libqcrilFramework \
+    libqmi \
+    libqmi_cci \
+    libqmi_client_helper \
+    libqmi_client_qmux \
+    libqmi_common_so \
+    libqmi_csi \
+    libqmi_encdec \
+    libqmi_legacy \
+    libqmiservices \
+    libril-qc-hal-qmi \
+    libril-qc-logger \
+    libril-qc-ltedirectdisc \
+    libril-qc-radioconfig \
+    librilqmiservices \
+    libsettings \
+    libtime_genoff \
+    libwms \
+    qcrild \
+    qcrild_librilutils
+
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.telephony.cdma.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.cdma.xml \
+    frameworks/native/data/etc/android.hardware.telephony.gsm.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.gsm.xml \
+    vendor/xiaomi/vayu/proprietary/vendor/etc/init/qcrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qcrild.rc \
+    $(foreach f,$(wildcard vendor/xiaomi/vayu/proprietary/vendor/radio/qcril_database/*.db vendor/xiaomi/vayu/proprietary/vendor/radio/qcril_database/upgrade/*.sql),\
+        $(f):$(TARGET_COPY_OUT_VENDOR)/$(patsubst vendor/xiaomi/vayu/proprietary/vendor/%,%,$(f)))
+
+# Radio
+PRODUCT_VENDOR_PROPERTIES += \
+    persist.radio.multisim.config=dsds \
+    persist.vendor.data.mode=concurrent \
+    persist.vendor.radio.apm_sim_not_pwdn=1 \
+    persist.vendor.radio.custom_ecc=1 \
+    persist.vendor.radio.data_con_rprt=1 \
+    persist.vendor.radio.data_ltd_sys_ind=1 \
+    persist.vendor.radio.enableadvancedscan=true \
+    persist.vendor.radio.force_ltd_sys_ind=1 \
+    persist.vendor.radio.force_on_dc=true \
+    persist.vendor.radio.manual_nw_rej_ct=1 \
+    persist.vendor.radio.procedure_bytes=SKIP \
+    persist.vendor.radio.rat_on=combine \
+    persist.vendor.radio.redir_party_num=1 \
+    persist.vendor.radio.sib16_support=1 \
+    persist.vendor.radio.usblockant=true \
+    ro.com.android.dataroaming=false \
+    ro.telephony.default_network=33,22

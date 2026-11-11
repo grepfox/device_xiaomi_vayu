@@ -12,6 +12,19 @@ on late-fs
     mount_all --late
 
 on post-fs-data
+    mkdir /data/vendor/radio 0770 system radio
+    mkdir /data/vendor/modem_config 0570 radio root
+    copy /vendor/radio/qcril_database/qcril.db /data/vendor/radio/qcril_prebuilt.db
+    chown radio radio /data/vendor/radio/qcril_prebuilt.db
+    chmod 0660 /data/vendor/radio/qcril_prebuilt.db
+    write /data/vendor/radio/prebuilt_db_support 1
+    chown radio radio /data/vendor/radio/prebuilt_db_support
+    chmod 0400 /data/vendor/radio/prebuilt_db_support
+    write /data/vendor/radio/db_check_done 0
+    chown radio radio /data/vendor/radio/db_check_done
+    chmod 0660 /data/vendor/radio/db_check_done
+    start vendor.qcrild
+    start vendor.qcrild2
     mkdir /data/vendor/tmp 0770 root root
     mkdir /data/vendor/tmp/tqftpserv 0770 root root
     chown system system /sys/class/backlight/backlight/brightness
