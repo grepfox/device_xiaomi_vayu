@@ -202,3 +202,23 @@ PRODUCT_VENDOR_PROPERTIES += \
     persist.vendor.radio.usblockant=true \
     ro.com.android.dataroaming=false \
     ro.telephony.default_network=33,22
+
+# Mobile data
+PRODUCT_PACKAGES += \
+    libconfigdb \
+    libdsi_netctrl \
+    libdsutils \
+    libnetmgr \
+    libnetmgr_common \
+    libnetmgr_rmnet_ext \
+    libnlnetmgr \
+    libqcrildatactl \
+    libqdp \
+    netmgrd
+
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/vayu/proprietary/vendor/etc/data/dsi_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/dsi_config.xml \
+    vendor/xiaomi/vayu/proprietary/vendor/etc/data/netmgr_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/netmgr_config.xml \
+    vendor/xiaomi/vayu/proprietary/vendor/etc/init/netmgrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netmgrd.rc \
+    $(foreach f,mdt b00 b01 b02 b03 b04,\
+        vendor/xiaomi/vayu/proprietary/vendor/firmware/ipa_fws.$(f):$(TARGET_COPY_OUT_VENDOR)/firmware/ipa_fws.$(f))
